@@ -39,7 +39,7 @@ select{min-width:0;max-width:100%}.tw{overflow-x:auto;margin:12px 0;border-radiu
 var M={bad_birth:'생년월일을 다시 확인해 주세요.',web_closed:'오늘 무료 풀이가 마감됐어요. 내일 다시 와 주세요.',web_ip_limit:'오늘 무료 풀이를 3번 다 보셨어요. 내일 다시 와 주세요.',too_fast:'너무 빨리 눌렀어요. 잠시 뒤에 다시 해 주세요.',ai_failed:'풀이를 만들지 못했어요. 다시 해 주세요.'};
 function T(t){var p=document.createElement('p');p.textContent=t;return p}
 f.addEventListener('submit',function(e){e.preventDefault();var y=+document.getElementById('ay').value,m=+document.getElementById('am').value,d=+document.getElementById('ad').value,h=document.getElementById('ah').value;o.textContent='';
-if(!(y>=1920&&y<=2026&&m>=1&&m<=12&&d>=1&&d<=31)||new Date(Date.UTC(y,m-1,d)).getUTCMonth()!==m-1){o.appendChild(T(M.bad_birth));return}
+if(!(y>=1920&&y<=new Date().getFullYear()&&m>=1&&m<=12&&d>=1&&d<=31)||new Date(Date.UTC(y,m-1,d)).getUTCMonth()!==m-1){o.appendChild(T(M.bad_birth));return}
 b.disabled=true;b.textContent='풀이를 만드는 중이에요';ev('ai_preview_submit');
 fetch(A,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({birth:{y:y,m:m,d:d,hourBranch:h===''?null:+h,sex:document.getElementById('as').value}})}).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})}).then(function(x){if(!x.ok||!x.j.result){o.appendChild(T(M[x.j.error]||'잠시 뒤에 다시 해 주세요.'));return}
 var r=x.j.result,c=document.createElement('div');c.className='card';var h3=document.createElement('h3');h3.textContent=r.keyword;c.appendChild(h3);c.appendChild(T(r.summary));var t=T(r.teaser);t.className='sub';c.appendChild(t);o.appendChild(c);ev('ai_preview_done');

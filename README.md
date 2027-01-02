@@ -13,7 +13,7 @@
 | 넣는 것 | 나오는 것 |
 | --- | --- |
 | `뱀이 집에 들어오는 꿈` | 뱀 꿈의 길몽·조심·상황따라 표시와 상황별 풀이 |
-| 연봉 `5000만` | 월 실수령액 3,571,572원 (2026년 기준, 비과세 월 20만원, 가족 1명) |
+| 연봉 `5000만` | 월 실수령액 3,556,607원 (2027년 기준, 비과세 월 20만원, 가족 1명) |
 | 오늘 날짜 | 12띠·12별자리 운세와 태어난 해별 한 줄 운세 |
 | 음력 생일 | 양력 날짜 (윤달 포함) |
 
@@ -94,12 +94,12 @@ python3 -m http.server 8000
 
 ### 월급·일
 
-- [연봉 실수령액 계산기 2026](https://kangraemin.github.io/oneul-kkum/yeonbong/) · [2027년 표](https://kangraemin.github.io/oneul-kkum/yeonbong/2027/)
-- [월급 실수령액 계산기 2026](https://kangraemin.github.io/oneul-kkum/wolgeup/)
-- [시급 월급 계산기 2026](https://kangraemin.github.io/oneul-kkum/sigeup/) · [2027년 최저시급](https://kangraemin.github.io/oneul-kkum/sigeup/10700/)
+- [연봉 실수령액 계산기 2027](https://kangraemin.github.io/oneul-kkum/yeonbong/) · [2027년 표](https://kangraemin.github.io/oneul-kkum/yeonbong/2027/)
+- [월급 실수령액 계산기 2027](https://kangraemin.github.io/oneul-kkum/wolgeup/)
+- [시급 월급 계산기 2027](https://kangraemin.github.io/oneul-kkum/sigeup/) · [2027년 최저시급](https://kangraemin.github.io/oneul-kkum/sigeup/10700/)
 - [퇴직금 계산기](https://kangraemin.github.io/oneul-kkum/toejikgeum/)
 - [연차 계산기](https://kangraemin.github.io/oneul-kkum/yeoncha/)
-- [실업급여 계산기 2026](https://kangraemin.github.io/oneul-kkum/silup/)
+- [실업급여 계산기 2027](https://kangraemin.github.io/oneul-kkum/silup/)
 - [육아휴직급여 계산기](https://kangraemin.github.io/oneul-kkum/yukahyujik/)
 - [프리랜서 3.3% 계산기](https://kangraemin.github.io/oneul-kkum/freelancer/)
 - [부가세 계산기](https://kangraemin.github.io/oneul-kkum/bugase/)
